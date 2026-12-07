@@ -10,6 +10,7 @@ sentence, then clean phrasing.
 import os
 
 CANDIDATES = [
+    "Your codebase has a README that says 'see the wiki', a wiki that says 'ask Dave', and Dave left in 2021.",
     "Your codebase runs on 47 TODOs older than your interns, three "
     "utils folders, and one function named final_v2_REAL that the "
     "whole company quietly depends on.",
@@ -33,7 +34,8 @@ CANDIDATES = [
 ]
 
 # A human consequence makes the sting ring true: a team, a company, prod.
-PEOPLE = ("interns", "team", "company", "prod", "nobody", "everyone")
+PEOPLE = ("interns", "team", "company", "prod", "nobody", "everyone",
+          "quietly")
 
 # Specific messes a developer recognises on sight.
 MESS = ("todo", "utils", "final_v2", "copy-pasted", "if-else",
